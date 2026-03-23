@@ -1,0 +1,139 @@
+body{
+margin:0%;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background: #000;
+color:white;
+display:flex;
+justify-content: center;
+}
+.container
+{
+width: 350px;
+margin-top: 60px;
+}
+.logo{
+    width: 50px;
+    height: 50px;
+    background: #E5A532;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+     font-weight: bold;
+     font-size: 20px;
+    
+}
+h1{
+    
+    margin-top:20px;
+    margin-bottom: 5px;
+}
+.subtitle{
+    color: #9c9c9c;
+    margin-bottom: 30px;
+}
+.label1{
+    font-size: 15px;
+    display: block;
+}
+.label2{
+    font-size: 15px;
+    display: block;
+
+}
+.inputbox{
+
+margin-top: 8px;
+    margin-bottom: 20px;
+
+}
+input
+{
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: #111;
+    color: white;
+    font-size: 14px;
+    padding:14px;
+    
+
+}
+.password-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+
+}
+.forgot{
+    color: #E5A532;
+    font-size: 13px;
+    text-decoration: none;
+}
+.password-container{
+    position: relative;
+}
+.eye{
+    position: absolute;
+    right: 15px;
+    top:12px;
+    
+    cursor: pointer
+}
+button{
+    width: 100%;
+    padding: 14px;
+    background: #E5A532;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+
+
+}
+.divider{
+    display: flex;
+    align-items: center;
+}
+.divider span{
+    margin: 0 10px;
+}
+.line{
+    flex: 1;
+    height: 1px;
+    background: grey;
+}
+.or{
+   margin:0 10px;
+   color: #9c9c9c;
+   margin-bottom: 10px;
+}
+.google{
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+.bottom{
+    text-align: center;
+    color:#9c9c9c;
+    text-decoration: none;
+}
+*{
+    box-sizing: border-box;
+}
+.bottom a{
+    color: #E5A532;
+    text-decoration: none;
+}
+
+
+    
+
